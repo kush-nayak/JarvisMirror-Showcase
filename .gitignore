@@ -1,0 +1,13 @@
+# Local secrets and operational configuration
+.env
+.env.*
+!.env.example
+credentials*.json
+token*.json
+secrets*.json
+*.pem
+*.key
+config.js
+*.log
+node_modules/
+.DS_Store
